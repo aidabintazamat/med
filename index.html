@@ -67,7 +67,7 @@ details p{color:var(--mut);margin-top:10px}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* ---- visuals ---- */
-.stage{position:relative;height:620px;perspective:1600px}
+.stage{position:relative;height:560px;perspective:1600px}
 .stage:before{content:"";position:absolute;inset:40px 0 0 30px;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgba(166,188,64,.45),rgba(166,188,64,0) 65%);filter:blur(10px)}
 .dev{position:absolute;left:50%;top:10px;width:300px;height:600px;margin-left:-150px;border-radius:48px;background:#0f1512;padding:12px;box-shadow:0 60px 80px -40px rgba(20,32,26,.55),inset 0 0 0 2px #2a332e;transform:rotateY(-16deg) rotateX(6deg) rotateZ(1deg);transform-style:preserve-3d;animation:float 7s ease-in-out infinite}
 .dev.sm{position:relative;left:auto;top:auto;margin:0 auto;width:250px;height:500px;transform:none;animation:none;border-radius:40px;padding:10px}
@@ -89,12 +89,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .chip{position:absolute;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:12px 16px;box-shadow:0 20px 40px -18px rgba(20,32,26,.35);font-size:14px;display:flex;gap:10px;align-items:center;z-index:3;animation:float 6s ease-in-out infinite}
 .chip b{display:block}.chip span{color:var(--mut);font-size:12px}
 .chip .e{font-size:22px}
-.c1{left:-30px;top:6px;animation-delay:-2s}.c2{right:-6px;top:300px;animation-delay:-4s}.c3{left:-10px;bottom:10px}
+.c1{left:-30px;top:10px;animation-delay:-2s}.c2{right:-30px;top:330px;animation-delay:-4s}.c3{left:-10px;bottom:90px}
+.lap{position:absolute;left:0;right:-40px;top:70px;border-radius:18px;background:#0f1512;padding:10px 10px 14px;box-shadow:0 60px 80px -40px rgba(20,32,26,.55);transform:rotateY(-14deg) rotateX(5deg);animation:float 7s ease-in-out infinite}
+.lap img{display:block;width:100%;border-radius:10px}
+.lap:after{content:"";position:absolute;left:-6%;right:-6%;bottom:-16px;height:16px;border-radius:0 0 18px 18px;background:linear-gradient(#d9ddd6,#b9beb6)}
+.shot{background:#0f1512;border-radius:26px;padding:8px;box-shadow:0 30px 50px -28px rgba(20,32,26,.5)}
+.shot img{display:block;width:100%;border-radius:20px}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
 .screens{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center}
 .screens h3{margin:18px 0 4px;font-size:18px}.screens p{color:var(--mut);font-size:15px}
 .ill{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:28px;background:linear-gradient(145deg,#eef5d6,#dbe9a6);box-shadow:inset 0 1px 0 #fff,0 10px 20px -12px rgba(111,138,31,.6);margin-bottom:14px}
-@media(max-width:860px){.stage{height:600px}.screens{grid-template-columns:1fr}.c1{left:0}.c2{right:0}}
+@media(max-width:860px){.stage{height:430px}.lap{right:0;left:0;top:60px}.c3{bottom:0!important}.screens{grid-template-columns:1fr}.c1{left:0}.c2{right:0}}
 @media(max-width:860px){.hero,.price{grid-template-columns:1fr}.pain,.grid,.steps{grid-template-columns:1fr}.law ul{grid-template-columns:1fr}.hero{padding-top:40px}.nav .btn{padding:10px 16px;font-size:14px}}
 </style>
 </head>
@@ -117,18 +122,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="note">Садик Plus — 21 900 ₸ в месяц · 12 кабинетов для всего сада</p>
   </div>
   <div class="stage" aria-hidden="true">
-    <div class="dev"><div class="scr"><div class="notch"></div>
-      <div class="sh"><small>Заведующая · сегодня</small><b>Готовность к проверке</b>
-        <div class="ring"><span>92%</span></div></div>
-      <div class="li"><div class="av">🌡️</div><div class="t">Утренний фильтр<i>48 из 48 детей</i></div><span class="tg ok">✓</span></div>
-      <div class="li"><div class="av">📗</div><div class="t">Медкнижки<i>2 истекают в декабре</i></div><span class="tg wn">!</span></div>
-      <div class="li"><div class="av">👃</div><div class="t">Органолептика<i>вид · запах · вкус · 3/3</i></div><span class="tg ok">✓</span></div>
-      <div class="li"><div class="av">🪟</div><div class="t">Проветривание<i>6 групп</i></div><span class="tg ok">✓</span></div>
-      <div class="li"><div class="av">🧴</div><div class="t">Дезсредства<i>учёт за ноябрь</i></div><span class="tg ok">✓</span></div>
-    </div></div>
-    <div class="chip c1"><span class="e">✅</span><div><b>Фильтр пройден</b><span>Группа «Солнышко» · 08:12</span></div></div>
-    <div class="chip c2"><span class="e">⏰</span><div><b>Медкнижка: 14 дней</b><span>Напоминание отправлено</span></div></div>
-    <div class="chip c3"><span class="e">📄</span><div><b>Годовой отчёт</b><span>Excel · PDF — готов</span></div></div>
+    <div class="lap"><img src="img/desk.jpg" alt="Медицинский кабинет ORDO — сводка готовности к проверке СЭС"></div>
+    <div class="chip c1"><span class="e">🛡️</span><div><b>Почти готов к проверке</b><span>Критичных нарушений нет</span></div></div>
+    <div class="chip c2"><span class="e">👃</span><div><b>Органолептика 14/14</b><span>Все блюда оценены</span></div></div>
+    <div class="chip c3"><span class="e">📄</span><div><b>Годовой отчёт</b><span>Excel · PDF одной кнопкой</span></div></div>
   </div>
 </div>
 </div>
@@ -162,40 +159,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section><div class="wrap">
   <h2>Как это выглядит</h2>
-  <p class="sub">Каждый видит только своё, а заведующая — весь сад.</p>
+  <p class="sub">Настоящие экраны платформы ORDO (демо-сад).</p>
   <div class="screens">
-    <div><div class="dev sm"><div class="scr"><div class="notch"></div>
-      <div class="sh"><small>Медсестра · 08:10</small><b>Утренний фильтр</b><div class="bar"><i style="width:75%"></i></div></div>
-      <div class="li"><div class="av">👧</div><div class="t">Айлин Н.<i>36,6° · жалоб нет</i></div><span class="tg ok">Допуск</span></div>
-      <div class="li"><div class="av">👦</div><div class="t">Тимур К.<i>36,7° · жалоб нет</i></div><span class="tg ok">Допуск</span></div>
-      <div class="li"><div class="av">👧</div><div class="t">Мадина С.<i>37,4° · насморк</i></div><span class="tg no">Домой</span></div>
-      <div class="li"><div class="av">👦</div><div class="t">Арсен Б.<i>после болезни</i></div><span class="tg wn">Справка</span></div>
-      <div class="li"><div class="av">👧</div><div class="t">Сафия Ж.<i>36,5° · жалоб нет</i></div><span class="tg ok">Допуск</span></div>
-    </div></div><h3>Медсестра</h3><p>Осмотр при приёме — одна отметка на ребёнка, воспитатель сразу видит допуск.</p></div>
-    <div><div class="dev sm"><div class="scr"><div class="notch"></div>
-      <div class="sh"><small>Няня · группа «Солнышко»</small><b>Мои задачи сегодня</b><div class="bar"><i style="width:60%"></i></div></div>
-      <div class="li"><div class="av">🪟</div><div class="t">Проветривание<i>до прихода детей</i></div><span class="tg ok">✓</span></div>
-      <div class="li"><div class="av">🧽</div><div class="t">Влажная уборка<i>с дезсредством</i></div><span class="tg ok">✓</span></div>
-      <div class="li"><div class="av">🧸</div><div class="t">Мытьё игрушек<i>в конце дня</i></div><span class="tg wn">17:30</span></div>
-      <div class="li"><div class="av">💡</div><div class="t">Кварцевание<i>30 минут</i></div><span class="tg wn">18:00</span></div>
-      <div class="li"><div class="av">🛏️</div><div class="t">Смена белья<i>раз в неделю</i></div><span class="tg ok">✓</span></div>
-    </div></div><h3>Няня</h3><p>Санитарные задачи группы по СанПиН — с напоминаниями по времени.</p></div>
-    <div><div class="dev sm"><div class="scr"><div class="notch"></div>
-      <div class="sh"><small>Заведующая · ноябрь</small><b>Светофор сада</b></div>
-      <div class="li"><div class="av">🟢</div><div class="t">Медицинские журналы<i>все заполнены</i></div><span class="tg ok">100%</span></div>
-      <div class="li"><div class="av">🟢</div><div class="t">Пищеблок<i>бракераж, меню</i></div><span class="tg ok">100%</span></div>
-      <div class="li"><div class="av">🟡</div><div class="t">Санрежим групп<i>2 записи сегодня</i></div><span class="tg wn">94%</span></div>
-      <div class="li"><div class="av">🟡</div><div class="t">Медкнижки<i>2 истекают</i></div><span class="tg wn">90%</span></div>
-      <div class="li"><div class="av">🟢</div><div class="t">Прививки<i>по календарю</i></div><span class="tg ok">100%</span></div>
-    </div></div><h3>Заведующая</h3><p>Видно, где всё готово к проверке, а где нужна запись — без обхода групп.</p></div>
-    <div><div class="dev sm"><div class="scr"><div class="notch"></div>
-      <div class="sh"><small>Медсестра · обед 12:00</small><b>Органолептика</b><div class="bar"><i style="width:66%"></i></div></div>
-      <div class="li"><div class="av">🍲</div><div class="t">Суп<i>вид · запах · вкус ✓</i></div><span class="tg ok">Выдать</span></div>
-      <div class="li"><div class="av">🍚</div><div class="t">Плов<i>вид · запах · вкус ✓</i></div><span class="tg ok">Выдать</span></div>
-      <div class="li"><div class="av">🥗</div><div class="t">Салат<i>консистенция?</i></div><span class="tg wn">Оценка</span></div>
-      <div class="li"><div class="av">🍞</div><div class="t">Хлеб<i>вид · запах ✓</i></div><span class="tg ok">Выдать</span></div>
-      <div class="li"><div class="av">🧃</div><div class="t">Компот<i>ожидает</i></div><span class="tg wn">12:10</span></div>
-    </div></div><h3>Органолептика</h3><p>Каждое блюдо перед выдачей: вид, цвет, запах, вкус, консистенция — и вывод.</p></div>
+    <div><div class="shot"><img src="img/m1.jpg" alt="ORDO медкабинет — Сводка готовности" loading="lazy"></div><h3>Сводка готовности</h3><p>Светофор проверки СЭС: критично, внимание, в порядке — на сегодня.</p></div>
+    <div><div class="shot"><img src="img/m3.jpg" alt="ORDO медкабинет — Все журналы" loading="lazy"></div><h3>Все журналы</h3><p>Утренний фильтр, 034/у, прививки, Манту, химиопрофилактика, гельминты и другие.</p></div>
+    <div><div class="shot"><img src="img/m5.jpg" alt="ORDO медкабинет — Органолептика блюд" loading="lazy"></div><h3>Органолептика блюд</h3><p>Оценка блюд по ДСМ-16 — запись, Excel и печать в PDF.</p></div>
+    <div><div class="shot"><img src="img/m6.jpg" alt="ORDO медкабинет — Годовой отчёт" loading="lazy"></div><h3>Годовой отчёт</h3><p>Свод журналов медкабинета за год — Excel или PDF одной кнопкой.</p></div>
   </div>
 </div></section>
 
