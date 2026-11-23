@@ -10,7 +10,7 @@
 <meta property="og:title" content="Медицинский кабинет детского сада — ORDO 360">
 <meta property="og:description" content="Все медицинские и санитарные журналы детского сада по СанПиН РК — в одном кабинете. Готовность к проверке видна сразу.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devices.css@0.2.0/dist/devices.min.css">
 <style>
 :root{--g:#A6BC40;--gd:#6f8a1f;--ink:#14201a;--mut:#5b6b62;--bg:#fbfcf8;--card:#fff;--line:#e6ebe1;--soft:#f1f6e4}
@@ -109,18 +109,59 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .ill{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:28px;background:linear-gradient(145deg,#eef5d6,#dbe9a6);box-shadow:inset 0 1px 0 #fff,0 10px 20px -12px rgba(111,138,31,.6);margin-bottom:14px}
 @media(max-width:860px){.stage{height:430px}.lap{right:0;left:0;top:60px}.c3{bottom:0!important}.screens{grid-template-columns:1fr}.c1{left:0}.c2{right:0}}
 @media(max-width:860px){.hero,.price{grid-template-columns:1fr}.pain,.grid,.steps{grid-template-columns:1fr}.law ul{grid-template-columns:1fr}.hero{padding-top:40px}.nav .btn{padding:10px 16px;font-size:14px}}
+
+/* ===== ORDO style (kz.ordo.education) ===== */
+:root{--g:#8cc04b;--gd:#71A438;--ink:#1F2E3D;--mut:#6D7B88;--bg:#F3F6F9;--card:#fff;--line:#E7ECF0;--soft:#EDF7E2}
+body{font-family:Manrope,system-ui,sans-serif;background:#fff;color:var(--ink)}
+.ms{font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;font-size:24px;line-height:1;display:inline-block;-webkit-font-smoothing:antialiased}
+.topbar{background:#EAF2FB;border-bottom:1px solid #DCE7F2;font-size:13px;font-weight:600}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:42px}
+.topbar a{text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+header{position:sticky;top:0;background:rgba(255,255,255,.92);border-bottom:1px solid var(--line)}
+.nav{height:70px}.nav img{height:34px}
+.nav .links{display:flex;gap:32px;font-weight:600;font-size:15px;margin-left:48px;flex:1}
+.nav .links a{text-decoration:none;color:var(--ink)}
+.btn{border-radius:12px;font-weight:700}
+.btn-g,.btn-p{background:var(--g);color:#fff;box-shadow:0 8px 18px -10px rgba(113,164,56,.9)}
+.btn-g:hover,.btn-p:hover{background:var(--gd);filter:none}
+.btn-o{border:1.5px solid #CFE3B4;color:var(--ink);background:#fff}
+.hero-band{background:var(--bg);position:relative;overflow:hidden}
+.hero-band:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#E1EAF3;left:-120px;top:-120px}
+.hero-band:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:#ECE6FA;right:-160px;top:40px;opacity:.8}
+.hero{position:relative;z-index:1}
+.pill{background:#E3F0D3;color:var(--gd);text-transform:uppercase;letter-spacing:.06em;font-size:13px;font-weight:700}
+h1{font-weight:800;letter-spacing:-.01em}
+h1 span{background:linear-gradient(90deg,#8cc04b,#5f9a2c);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-weight:800}
+.eyebrow{display:block;color:var(--gd);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.pain div,.f,.steps div,details{border-radius:18px;border-color:var(--line);box-shadow:none}
+.f:hover{border-color:#D6DEE6;box-shadow:0 16px 34px -20px rgba(38,55,74,.32)}
+.ill{width:48px;height:48px;border-radius:14px;background:var(--abg,#E7F6EE);color:var(--afg,#1F9D57);box-shadow:none;font-size:0}
+.ill .ms{font-size:26px}
+.law{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.law h2{color:var(--ink)}.law p{color:var(--mut)!important}
+.law li:before{color:var(--gd)}
+.price{background:var(--soft);border:1px solid #DCEBC8}
+.cab span{border-radius:12px}
+.cab span.on{background:var(--g);border-color:var(--g);color:#fff}
+.chip{border-radius:16px;background:#fff;border:1px solid var(--line)}
+.steps div:before{background:var(--g)}
+footer{background:var(--bg)}
+@media(max-width:860px){.nav .links{display:none}}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="wrap"><a href="tel:+77767233070"><span class="ms" style="font-size:16px">call</span>+7 776 723 30 70</a><span>🇰🇿 Казахстан · RU</span></div></div>
 <header><div class="wrap nav">
-  <img src="ORDO360_logo_vector.svg" alt="ORDO 360">
-  <a class="btn btn-p" href="https://wa.me/77767233070?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B4%D0%B5%D0%BC%D0%BE%20%D0%BC%D0%B5%D0%B4%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B0">Демо за 15 минут</a>
+  <a href="https://kz.ordo.education/"><img src="ORDO360_logo_vector.svg" alt="ORDO 360"></a>
+  <nav class="links"><a href="https://kz.ordo.education/organizations">Организации</a><a href="https://kz.ordo.education/#register-business">Для бизнеса</a><a href="https://ordo.education/courses">Курсы</a></nav>
+  <a class="btn btn-p" href="https://kz.ordo.education/#register-business">Попробовать</a>
 </div></header>
 
 <main>
-<div class="wrap hero">
+<div class="hero-band"><div class="wrap hero">
   <div>
-    <span class="pill">🩺 Медицинский кабинет детского сада</span>
+    <span class="pill">Медицинский кабинет детского сада</span>
     <h1>Все журналы медсестры — <span>в одном телефоне</span></h1>
     <p class="lead">Утренний фильтр, прививки, медкнижки, органолептический журнал, бракераж и санитарные журналы по СанПиН РК. Отметили — и всё сохранилось. Готовность к проверке видна сразу.</p>
     <div class="cta">
@@ -131,14 +172,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <div class="stage" aria-hidden="true">
     <div class="mbx"><div class="device device-macbook-pro"><div class="device-frame"><img class="device-screen" src="img/desk.jpg" alt=""></div><div class="device-stripe"></div><div class="device-header"></div><div class="device-sensors"></div><div class="device-btns"></div><div class="device-power"></div></div></div>
-    <div class="chip c1"><span class="e">🚦</span><div><b>Светофор проверки СЭС</b><span>Видно, что исправить сегодня</span></div></div>
-    <div class="chip c2"><span class="e">👃</span><div><b>Органолептика 11/13</b><span>Блюда меню оценены</span></div></div>
-    <div class="chip c3"><span class="e">📄</span><div><b>Годовой отчёт</b><span>Excel · PDF одной кнопкой</span></div></div>
+    <div class="chip c1"><span class="e ms" style="color:#71A438;font-size:26px">traffic</span><div><b>Светофор проверки СЭС</b><span>Видно, что исправить сегодня</span></div></div>
+    <div class="chip c2"><span class="e ms" style="color:#71A438;font-size:26px">restaurant</span><div><b>Органолептика 11/13</b><span>Блюда меню оценены</span></div></div>
+    <div class="chip c3"><span class="e ms" style="color:#71A438;font-size:26px">description</span><div><b>Годовой отчёт</b><span>Excel · PDF одной кнопкой</span></div></div>
   </div>
+</div>
 </div>
 </div>
 
 <section><div class="wrap">
+  <span class="eyebrow">Проблема</span>
   <h2>Знакомо?</h2>
   <p class="sub">Медсестра ведёт десятки бумажных журналов, а проверка приходит без предупреждения.</p>
   <div class="pain">
@@ -149,23 +192,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section><div class="wrap">
+  <span class="eyebrow">Возможности</span>
   <h2>Что умеет медицинский кабинет ORDO</h2>
   <p class="sub">Каждое действие — одна отметка в телефоне. Записи привязаны к ребёнку, группе и дате.</p>
   <div class="grid">
-    <div class="f"><div class="ill">🌡️</div><h3>Утренний фильтр</h3><p>Осмотр детей при приёме: отметка за секунды, допуск в группу и сигнал воспитателю.</p></div>
-    <div class="f"><div class="ill">💉</div><h3>Прививки и справки</h3><p>Календарь прививок, справки после болезни, медосмотры — с напоминаниями о сроках.</p></div>
-    <div class="f"><div class="ill">📗</div><h3>Медкнижки сотрудников</h3><p>Сроки медосмотров и гигобучения. Система заранее предупредит, у кого истекает.</p></div>
-    <div class="f"><div class="ill">👃</div><h3>Органолептический журнал</h3><p>Оценка каждого блюда перед выдачей: внешний вид, цвет, запах, вкус, консистенция — с выводом «разрешено к выдаче» и подписью.</p></div>
-    <div class="f"><div class="ill">🍽️</div><h3>Бракераж и пищеблок</h3><p>Бракераж готовой пищи и сырья, суточные пробы — вместе с кабинетом повара.</p></div>
-    <div class="f"><div class="ill">🧼</div><h3>Санитарные журналы групп</h3><p>Проветривание, кварцевание, уборка, бельё, игрушки, питьевой режим — отмечает няня, видит медсестра.</p></div>
-    <div class="f"><div class="ill">🚦</div><h3>Светофор готовности</h3><p>Заведующая сразу видит, где всё в порядке, а где нужна запись. Без обхода групп.</p></div>
-    <div class="f"><div class="ill">🦠</div><h3>Карантин и дезрежим</h3><p>Усиленный режим уборки в группе на период карантина — задачи няне назначаются автоматически.</p></div>
-    <div class="f"><div class="ill">🧾</div><h3>Годовой отчёт</h3><p>Отчёты и выгрузки в Excel и PDF одной кнопкой — для проверки и для руководства.</p></div>
-    <div class="f"><div class="ill">🔒</div><h3>Доступ по ролям</h3><p>Диагнозы видит только медработник. Няня и воспитатель — только то, что нужно для работы.</p></div>
+    <div class="f"><div class="ill" style="--abg:#FDEEEF;--afg:#D83A54"><span class="ms">thermostat</span></div><h3>Утренний фильтр</h3><p>Осмотр детей при приёме: отметка за секунды, допуск в группу и сигнал воспитателю.</p></div>
+    <div class="f"><div class="ill" style="--abg:#EAF0FE;--afg:#2E90D9"><span class="ms">vaccines</span></div><h3>Прививки и справки</h3><p>Календарь прививок, справки после болезни, медосмотры — с напоминаниями о сроках.</p></div>
+    <div class="f"><div class="ill" style="--abg:#E7F5F5;--afg:#0E9C9C"><span class="ms">badge</span></div><h3>Медкнижки сотрудников</h3><p>Сроки медосмотров и гигобучения. Система заранее предупредит, у кого истекает.</p></div>
+    <div class="f"><div class="ill" style="--abg:#FBF1E1;--afg:#E0912E"><span class="ms">restaurant</span></div><h3>Органолептический журнал</h3><p>Оценка каждого блюда перед выдачей: внешний вид, цвет, запах, вкус, консистенция — с выводом «разрешено к выдаче» и подписью.</p></div>
+    <div class="f"><div class="ill" style="--abg:#FBF1E1;--afg:#C67A1B"><span class="ms">soup_kitchen</span></div><h3>Бракераж и пищеблок</h3><p>Бракераж готовой пищи и сырья, суточные пробы — вместе с кабинетом повара.</p></div>
+    <div class="f"><div class="ill" style="--abg:#E7F5F5;--afg:#0E9C9C"><span class="ms">cleaning_services</span></div><h3>Санитарные журналы групп</h3><p>Проветривание, кварцевание, уборка, бельё, игрушки, питьевой режим — отмечает няня, видит медсестра.</p></div>
+    <div class="f"><div class="ill" style="--abg:#E7F6EE;--afg:#1F9D57"><span class="ms">traffic</span></div><h3>Светофор готовности</h3><p>Заведующая сразу видит, где всё в порядке, а где нужна запись. Без обхода групп.</p></div>
+    <div class="f"><div class="ill" style="--abg:#FDEEEF;--afg:#E8455E"><span class="ms">coronavirus</span></div><h3>Карантин и дезрежим</h3><p>Усиленный режим уборки в группе на период карантина — задачи няне назначаются автоматически.</p></div>
+    <div class="f"><div class="ill" style="--abg:#F0E9FE;--afg:#7C3AED"><span class="ms">description</span></div><h3>Годовой отчёт</h3><p>Отчёты и выгрузки в Excel и PDF одной кнопкой — для проверки и для руководства.</p></div>
+    <div class="f"><div class="ill" style="--abg:#ECECFB;--afg:#5757C9"><span class="ms">lock</span></div><h3>Доступ по ролям</h3><p>Диагнозы видит только медработник. Няня и воспитатель — только то, что нужно для работы.</p></div>
   </div>
 </div></section>
 
 <section><div class="wrap">
+  <span class="eyebrow">Платформа</span>
   <h2>Как это выглядит</h2>
   <p class="sub">Настоящие экраны платформы ORDO — сад сети Ordogen, телефон заведующей.</p>
   <div class="screens">
@@ -210,6 +255,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section><div class="wrap">
+  <span class="eyebrow">Старт</span>
   <h2>Как подключиться</h2>
   <div class="steps">
     <div><h3>Регистрация</h3><p class="note">Зарегистрируйте сад на kz.ordo.education — 2 минуты.</p></div>
@@ -219,6 +265,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section><div class="wrap">
+  <span class="eyebrow">FAQ</span>
   <h2>Частые вопросы</h2>
   <details><summary>Нужно ли вести бумажные журналы параллельно?</summary><p>Журналы формируются в системе и выгружаются в Excel и PDF — их можно распечатать к проверке в нужном виде.</p></details>
   <details><summary>Кто заполняет санитарные журналы групп?</summary><p>Няня (помощник воспитателя) отмечает проветривание, уборку, смену белья и другие процедуры в своей группе. Медсестра и заведующая видят выполнение.</p></details>
