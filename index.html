@@ -11,6 +11,7 @@
 <meta property="og:description" content="Все медицинские и санитарные журналы детского сада по СанПиН РК — в одном кабинете. Готовность к проверке видна сразу.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devices.css@0.2.0/dist/devices.min.css">
 <style>
 :root{--g:#A6BC40;--gd:#6f8a1f;--ink:#14201a;--mut:#5b6b62;--bg:#fbfcf8;--card:#fff;--line:#e6ebe1;--soft:#f1f6e4}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -95,6 +96,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .lap:after{content:"";position:absolute;left:-6%;right:-6%;bottom:-16px;height:16px;border-radius:0 0 18px 18px;background:linear-gradient(#d9ddd6,#b9beb6)}
 .shot{background:#0f1512;border-radius:26px;padding:8px;box-shadow:0 30px 50px -28px rgba(20,32,26,.5)}
 .shot img{display:block;width:100%;border-radius:20px}
+
+.mbx{position:absolute;left:-10px;top:90px;zoom:.82;animation:float 7s ease-in-out infinite}
+.device .device-screen{object-fit:cover;object-position:top left;background:#fff}
+.phx{zoom:.58;margin:0 auto;display:flex;justify-content:center}
+.screens>div{display:flex;flex-direction:column;align-items:center}
+@media(max-width:860px){.mbx{zoom:.6;left:0;top:70px}.phx{zoom:.7}}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
 .screens{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center}
 .screens h3{margin:18px 0 4px;font-size:18px}.screens p{color:var(--mut);font-size:15px}
@@ -122,7 +129,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="note">Садик Plus — 21 900 ₸ в месяц · 12 кабинетов для всего сада</p>
   </div>
   <div class="stage" aria-hidden="true">
-    <div class="lap"><img src="img/desk.jpg" alt="Медицинский кабинет ORDO — сводка готовности к проверке СЭС"></div>
+    <div class="mbx"><div class="device device-macbook-pro"><div class="device-frame"><img class="device-screen" src="img/desk.jpg" alt=""></div><div class="device-stripe"></div><div class="device-header"></div><div class="device-sensors"></div><div class="device-btns"></div><div class="device-power"></div></div></div>
     <div class="chip c1"><span class="e">🛡️</span><div><b>Почти готов к проверке</b><span>Критичных нарушений нет</span></div></div>
     <div class="chip c2"><span class="e">👃</span><div><b>Органолептика 14/14</b><span>Все блюда оценены</span></div></div>
     <div class="chip c3"><span class="e">📄</span><div><b>Годовой отчёт</b><span>Excel · PDF одной кнопкой</span></div></div>
@@ -161,10 +168,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <h2>Как это выглядит</h2>
   <p class="sub">Настоящие экраны платформы ORDO (демо-сад).</p>
   <div class="screens">
-    <div><div class="shot"><img src="img/m1.jpg" alt="ORDO медкабинет — Сводка готовности" loading="lazy"></div><h3>Сводка готовности</h3><p>Светофор проверки СЭС: критично, внимание, в порядке — на сегодня.</p></div>
-    <div><div class="shot"><img src="img/m3.jpg" alt="ORDO медкабинет — Все журналы" loading="lazy"></div><h3>Все журналы</h3><p>Утренний фильтр, 034/у, прививки, Манту, химиопрофилактика, гельминты и другие.</p></div>
-    <div><div class="shot"><img src="img/m5.jpg" alt="ORDO медкабинет — Органолептика блюд" loading="lazy"></div><h3>Органолептика блюд</h3><p>Оценка блюд по ДСМ-16 — запись, Excel и печать в PDF.</p></div>
-    <div><div class="shot"><img src="img/m6.jpg" alt="ORDO медкабинет — Годовой отчёт" loading="lazy"></div><h3>Годовой отчёт</h3><p>Свод журналов медкабинета за год — Excel или PDF одной кнопкой.</p></div>
+    <div><div class="phx"><div class="device device-iphone-14-pro"><div class="device-frame"><img class="device-screen" src="img/m1.jpg" alt=""></div><div class="device-stripe"></div><div class="device-header"></div><div class="device-sensors"></div><div class="device-btns"></div><div class="device-power"></div><div class="device-home"></div></div></div><h3>Сводка готовности</h3><p>Светофор проверки СЭС: критично, внимание, в порядке — на сегодня.</p></div>
+    <div><div class="phx"><div class="device device-iphone-14-pro"><div class="device-frame"><img class="device-screen" src="img/m3.jpg" alt=""></div><div class="device-stripe"></div><div class="device-header"></div><div class="device-sensors"></div><div class="device-btns"></div><div class="device-power"></div><div class="device-home"></div></div></div><h3>Все журналы</h3><p>Утренний фильтр, 034/у, прививки, Манту, химиопрофилактика, гельминты и другие.</p></div>
+    <div><div class="phx"><div class="device device-iphone-14-pro"><div class="device-frame"><img class="device-screen" src="img/m5.jpg" alt=""></div><div class="device-stripe"></div><div class="device-header"></div><div class="device-sensors"></div><div class="device-btns"></div><div class="device-power"></div><div class="device-home"></div></div></div><h3>Органолептика блюд</h3><p>Оценка блюд по ДСМ-16 — запись, Excel и печать в PDF.</p></div>
+    <div><div class="phx"><div class="device device-iphone-14-pro"><div class="device-frame"><img class="device-screen" src="img/m6.jpg" alt=""></div><div class="device-stripe"></div><div class="device-header"></div><div class="device-sensors"></div><div class="device-btns"></div><div class="device-power"></div><div class="device-home"></div></div></div><h3>Годовой отчёт</h3><p>Свод журналов медкабинета за год — Excel или PDF одной кнопкой.</p></div>
   </div>
 </div></section>
 
