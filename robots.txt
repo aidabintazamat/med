@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://med.ordo.education/sitemap.xml
